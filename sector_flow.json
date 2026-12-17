@@ -1,12 +1,12 @@
 {
   "ok": true,
-  "generated_at_hkt": "2026-12-18 02:50:21 HKT",
+  "generated_at_hkt": "2026-12-18 06:40:24 HKT",
   "session_date": "2026-12-17",
   "session_label": "2026-12-17 (星期四)",
   "session_hours": "09:30–16:00 ET",
-  "as_of_et": "2026-12-17 13:50 ET",
-  "as_of_clock": "13:50",
-  "n_timestamps": 53,
+  "as_of_et": "2026-12-17 15:55 ET",
+  "as_of_clock": "15:55",
+  "n_timestamps": 78,
   "n_tickers_mapped": 500,
   "n_tickers_other": 0,
   "n_tickers_downloaded": 500,
@@ -65,31 +65,20 @@
     {
       "sector": "Information Technology",
       "zh": "科技",
-      "cum_m": 129215.431
+      "cum_m": 71202.584
     },
     {
       "sector": "Consumer Discretionary",
       "zh": "非必需消費",
-      "cum_m": 7926.171
+      "cum_m": 20592.536
     },
     {
-      "sector": "Industrials",
-      "zh": "工業",
-      "cum_m": 3484.049
+      "sector": "Financials",
+      "zh": "金融",
+      "cum_m": 7937.755
     }
   ],
-  "top_outflow": [
-    {
-      "sector": "Consumer Staples",
-      "zh": "必需消費",
-      "cum_m": -381.636
-    },
-    {
-      "sector": "Health Care",
-      "zh": "醫療保健",
-      "cum_m": -229.259
-    }
-  ],
+  "top_outflow": [],
   "series": [
     {
       "timestamp_et": "2026-12-17 09:30",
@@ -97,58 +86,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": -3500.341,
-          "bar_m": -3500.341
+          "cum_m": -4288.491,
+          "bar_m": -4288.491
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": -341.194,
-          "bar_m": -341.194
+          "cum_m": -339.143,
+          "bar_m": -339.143
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -1069.468,
-          "bar_m": -1069.468
+          "cum_m": -1071.715,
+          "bar_m": -1071.715
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 965.925,
-          "bar_m": 965.925
+          "cum_m": 871.694,
+          "bar_m": 871.694
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 223.111,
-          "bar_m": 223.111
+          "cum_m": 214.012,
+          "bar_m": 214.012
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 628.826,
-          "bar_m": 628.826
+          "cum_m": 632.703,
+          "bar_m": 632.703
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 245.515,
-          "bar_m": 245.515
+          "cum_m": 271.499,
+          "bar_m": 271.499
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 154.321,
-          "bar_m": 154.321
+          "cum_m": 163.546,
+          "bar_m": 163.546
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 76.912,
-          "bar_m": 76.912
+          "cum_m": 76.901,
+          "bar_m": 76.901
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 20.247,
-          "bar_m": 20.247
+          "cum_m": 6.997,
+          "bar_m": 6.997
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": -972.748,
-          "bar_m": -972.748
+          "cum_m": -980.118,
+          "bar_m": -980.118
         }
       }
     },
@@ -158,58 +147,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": -1849.963,
-          "bar_m": 1650.378
+          "cum_m": -4077.536,
+          "bar_m": 210.955
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": -203.912,
-          "bar_m": 137.282
+          "cum_m": -205.752,
+          "bar_m": 133.391
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -999.202,
-          "bar_m": 70.266
+          "cum_m": -1000.616,
+          "bar_m": 71.098
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 1187.022,
-          "bar_m": 221.098
+          "cum_m": 1092.517,
+          "bar_m": 220.824
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 219.194,
-          "bar_m": -3.917
+          "cum_m": 210.277,
+          "bar_m": -3.734
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 741.381,
-          "bar_m": 112.555
+          "cum_m": 738.784,
+          "bar_m": 106.081
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 273.125,
-          "bar_m": 27.61
+          "cum_m": 299.141,
+          "bar_m": 27.642
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 149.917,
-          "bar_m": -4.403
+          "cum_m": 159.142,
+          "bar_m": -4.405
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 120.588,
-          "bar_m": 43.676
+          "cum_m": 119.349,
+          "bar_m": 42.448
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 6.277,
-          "bar_m": -13.969
+          "cum_m": -6.974,
+          "bar_m": -13.971
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": -404.301,
-          "bar_m": 568.447
+          "cum_m": -411.707,
+          "bar_m": 568.411
         }
       }
     },
@@ -219,58 +208,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": -748.185,
-          "bar_m": 1101.777
+          "cum_m": -2967.617,
+          "bar_m": 1109.919
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": -200.534,
-          "bar_m": 3.378
+          "cum_m": -195.792,
+          "bar_m": 9.96
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -947.552,
-          "bar_m": 51.65
+          "cum_m": -939.234,
+          "bar_m": 61.382
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 1090.547,
-          "bar_m": -96.476
+          "cum_m": 957.88,
+          "bar_m": -134.637
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 171.31,
-          "bar_m": -47.884
+          "cum_m": 165.274,
+          "bar_m": -45.003
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 706.512,
-          "bar_m": -34.869
+          "cum_m": 709.645,
+          "bar_m": -29.139
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 280.628,
-          "bar_m": 7.503
+          "cum_m": 306.646,
+          "bar_m": 7.505
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 153.267,
-          "bar_m": 3.349
+          "cum_m": 162.592,
+          "bar_m": 3.45
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 90.719,
-          "bar_m": -29.869
+          "cum_m": 104.868,
+          "bar_m": -14.481
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": -3.516,
-          "bar_m": -9.793
+          "cum_m": -16.772,
+          "bar_m": -9.798
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": -406.92,
-          "bar_m": -2.619
+          "cum_m": -414.289,
+          "bar_m": -2.583
         }
       }
     },
@@ -280,58 +269,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 615.764,
-          "bar_m": 1363.949
+          "cum_m": -1529.756,
+          "bar_m": 1437.861
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": -93.542,
-          "bar_m": 106.992
+          "cum_m": -93.437,
+          "bar_m": 102.355
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -1040.897,
-          "bar_m": -93.345
+          "cum_m": -1033.669,
+          "bar_m": -94.434
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 1554.104,
-          "bar_m": 463.557
+          "cum_m": 1424.413,
+          "bar_m": 466.533
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 179.141,
-          "bar_m": 7.832
+          "cum_m": 173.15,
+          "bar_m": 7.876
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 847.142,
-          "bar_m": 140.63
+          "cum_m": 831.565,
+          "bar_m": 121.92
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 362.664,
-          "bar_m": 82.036
+          "cum_m": 362.36,
+          "bar_m": 55.714
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 214.546,
-          "bar_m": 61.279
+          "cum_m": 216.572,
+          "bar_m": 53.98
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 133.826,
-          "bar_m": 43.106
+          "cum_m": 141.747,
+          "bar_m": 36.879
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 45.597,
-          "bar_m": 49.113
+          "cum_m": 32.353,
+          "bar_m": 49.125
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 310.18,
-          "bar_m": 717.099
+          "cum_m": 316.641,
+          "bar_m": 730.931
         }
       }
     },
@@ -341,58 +330,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 1250.758,
-          "bar_m": 634.994
+          "cum_m": -894.718,
+          "bar_m": 635.039
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 0.192,
-          "bar_m": 93.734
+          "cum_m": -3.973,
+          "bar_m": 89.464
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -1098.932,
-          "bar_m": -58.035
+          "cum_m": -1093.477,
+          "bar_m": -59.808
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 1807.039,
-          "bar_m": 252.935
+          "cum_m": 1675.814,
+          "bar_m": 251.401
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 218.38,
-          "bar_m": 39.239
+          "cum_m": 230.623,
+          "bar_m": 57.473
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1062.448,
-          "bar_m": 215.307
+          "cum_m": 1034.601,
+          "bar_m": 203.036
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 350.154,
-          "bar_m": -12.51
+          "cum_m": 349.863,
+          "bar_m": -12.497
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 287.95,
-          "bar_m": 73.404
+          "cum_m": 287.867,
+          "bar_m": 71.295
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 221.484,
-          "bar_m": 87.658
+          "cum_m": 212.296,
+          "bar_m": 70.55
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 82.065,
-          "bar_m": 36.468
+          "cum_m": 68.833,
+          "bar_m": 36.48
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 284.452,
-          "bar_m": -25.727
+          "cum_m": 290.934,
+          "bar_m": -25.708
         }
       }
     },
@@ -402,58 +391,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 1120.747,
-          "bar_m": -130.011
+          "cum_m": -1029.874,
+          "bar_m": -135.157
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 193.396,
-          "bar_m": 193.205
+          "cum_m": 233.932,
+          "bar_m": 237.905
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -1050.952,
-          "bar_m": 47.979
+          "cum_m": -1045.506,
+          "bar_m": 47.971
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 2197.678,
-          "bar_m": 390.639
+          "cum_m": 2068.462,
+          "bar_m": 392.647
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 346.178,
-          "bar_m": 127.797
+          "cum_m": 358.412,
+          "bar_m": 127.789
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1322.063,
-          "bar_m": 259.614
+          "cum_m": 1282.798,
+          "bar_m": 248.198
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 324.618,
-          "bar_m": -25.536
+          "cum_m": 324.335,
+          "bar_m": -25.528
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 394.638,
-          "bar_m": 106.688
+          "cum_m": 394.552,
+          "bar_m": 106.685
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 266.951,
-          "bar_m": 45.467
+          "cum_m": 257.76,
+          "bar_m": 45.463
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 115.934,
-          "bar_m": 33.869
+          "cum_m": 102.679,
+          "bar_m": 33.846
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 263.658,
-          "bar_m": -20.794
+          "cum_m": 269.669,
+          "bar_m": -21.265
         }
       }
     },
@@ -463,58 +452,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 3367.569,
-          "bar_m": 2246.822
+          "cum_m": 2249.807,
+          "bar_m": 3279.681
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 283.401,
-          "bar_m": 90.004
+          "cum_m": 323.389,
+          "bar_m": 89.457
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -865.401,
-          "bar_m": 185.552
+          "cum_m": -855.625,
+          "bar_m": 189.881
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 2217.682,
-          "bar_m": 20.004
+          "cum_m": 2106.116,
+          "bar_m": 37.654
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 308.133,
-          "bar_m": -38.045
+          "cum_m": 333.387,
+          "bar_m": -25.025
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1648.407,
-          "bar_m": 326.344
+          "cum_m": 1588.185,
+          "bar_m": 305.387
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 295.641,
-          "bar_m": -28.977
+          "cum_m": 295.333,
+          "bar_m": -29.003
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 425.882,
-          "bar_m": 31.244
+          "cum_m": 425.824,
+          "bar_m": 31.272
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 278.684,
-          "bar_m": 11.733
+          "cum_m": 269.51,
+          "bar_m": 11.751
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 114.156,
-          "bar_m": -1.778
+          "cum_m": 100.837,
+          "bar_m": -1.842
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 273.543,
-          "bar_m": 9.885
+          "cum_m": 279.653,
+          "bar_m": 9.984
         }
       }
     },
@@ -524,58 +513,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 3174.141,
-          "bar_m": -193.428
+          "cum_m": 185.88,
+          "bar_m": -2063.927
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 523.773,
-          "bar_m": 240.372
+          "cum_m": 563.764,
+          "bar_m": 240.374
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -815.719,
-          "bar_m": 49.681
+          "cum_m": -714.504,
+          "bar_m": 141.121
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 2579.503,
-          "bar_m": 361.822
+          "cum_m": 2476.061,
+          "bar_m": 369.946
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 292.86,
-          "bar_m": -15.273
+          "cum_m": 290.075,
+          "bar_m": -43.311
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1848.512,
-          "bar_m": 200.105
+          "cum_m": 1788.204,
+          "bar_m": 200.019
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 372.766,
-          "bar_m": 77.125
+          "cum_m": 372.45,
+          "bar_m": 77.117
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 362.97,
-          "bar_m": -62.911
+          "cum_m": 362.864,
+          "bar_m": -62.96
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 270.711,
-          "bar_m": -7.973
+          "cum_m": 261.453,
+          "bar_m": -8.058
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 166.012,
-          "bar_m": 51.855
+          "cum_m": 149.749,
+          "bar_m": 48.912
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 372.538,
-          "bar_m": 98.995
+          "cum_m": 585.254,
+          "bar_m": 305.601
         }
       }
     },
@@ -585,58 +574,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": -4790.396,
-          "bar_m": -7964.537
+          "cum_m": 1151.525,
+          "bar_m": 965.645
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 515.035,
-          "bar_m": -8.738
+          "cum_m": 555.022,
+          "bar_m": -8.742
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -664.616,
-          "bar_m": 151.103
+          "cum_m": -565.2,
+          "bar_m": 149.305
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 2734.422,
-          "bar_m": 154.918
+          "cum_m": 2631.012,
+          "bar_m": 154.951
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 344.277,
-          "bar_m": 51.417
+          "cum_m": 341.466,
+          "bar_m": 51.391
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1876.531,
-          "bar_m": 28.019
+          "cum_m": 1816.156,
+          "bar_m": 27.952
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 461.743,
-          "bar_m": 88.977
+          "cum_m": 461.156,
+          "bar_m": 88.706
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 442.396,
-          "bar_m": 79.426
+          "cum_m": 442.76,
+          "bar_m": 79.896
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 230.877,
-          "bar_m": -39.833
+          "cum_m": 221.602,
+          "bar_m": -39.851
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 186.412,
-          "bar_m": 20.401
+          "cum_m": 170.188,
+          "bar_m": 20.44
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 448.052,
-          "bar_m": 75.514
+          "cum_m": 771.541,
+          "bar_m": 186.287
         }
       }
     },
@@ -646,58 +635,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": -6809.119,
-          "bar_m": -2018.723
+          "cum_m": -13594.423,
+          "bar_m": -14745.948
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 506.077,
-          "bar_m": -8.958
+          "cum_m": 547.829,
+          "bar_m": -7.193
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -271.036,
-          "bar_m": 393.58
+          "cum_m": -171.524,
+          "bar_m": 393.676
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 332.026,
-          "bar_m": -2402.395
+          "cum_m": 2578.081,
+          "bar_m": -52.931
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 463.871,
-          "bar_m": 119.594
+          "cum_m": 453.064,
+          "bar_m": 111.598
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1717.256,
-          "bar_m": -159.275
+          "cum_m": 1688.74,
+          "bar_m": -127.416
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 411.003,
-          "bar_m": -50.74
+          "cum_m": 410.441,
+          "bar_m": -50.715
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 530.616,
-          "bar_m": 88.22
+          "cum_m": 530.958,
+          "bar_m": 88.198
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 301.16,
-          "bar_m": 70.283
+          "cum_m": 291.882,
+          "bar_m": 70.279
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 181.621,
-          "bar_m": -4.792
+          "cum_m": 165.404,
+          "bar_m": -4.785
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 175.509,
-          "bar_m": -272.542
+          "cum_m": 498.992,
+          "bar_m": -272.549
         }
       }
     },
@@ -707,58 +696,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": -7422.23,
-          "bar_m": -613.111
+          "cum_m": -14207.37,
+          "bar_m": -612.947
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 507.036,
-          "bar_m": 0.959
+          "cum_m": 548.817,
+          "bar_m": 0.988
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -135.607,
-          "bar_m": 135.429
+          "cum_m": 25.576,
+          "bar_m": 197.1
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": -1767.939,
-          "bar_m": -2099.965
+          "cum_m": 565.912,
+          "bar_m": -2012.169
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 491.096,
-          "bar_m": 27.225
+          "cum_m": 480.213,
+          "bar_m": 27.149
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1514.78,
-          "bar_m": -202.475
+          "cum_m": 1535.221,
+          "bar_m": -153.52
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 438.648,
-          "bar_m": 27.645
+          "cum_m": 438.079,
+          "bar_m": 27.638
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 552.53,
-          "bar_m": 21.913
+          "cum_m": 552.222,
+          "bar_m": 21.264
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 265.502,
-          "bar_m": -35.658
+          "cum_m": 332.983,
+          "bar_m": 41.101
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 147.618,
-          "bar_m": -34.002
+          "cum_m": 131.408,
+          "bar_m": -33.996
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 118.894,
-          "bar_m": -56.615
+          "cum_m": 443.227,
+          "bar_m": -55.765
         }
       }
     },
@@ -768,58 +757,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": -7803.096,
-          "bar_m": -380.866
+          "cum_m": -14052.994,
+          "bar_m": 154.376
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1265.549,
-          "bar_m": 758.512
+          "cum_m": 988.556,
+          "bar_m": 439.74
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -33.71,
-          "bar_m": 101.897
+          "cum_m": 143.531,
+          "bar_m": 117.955
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": -1702.604,
-          "bar_m": 65.335
+          "cum_m": 631.331,
+          "bar_m": 65.419
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 477.717,
-          "bar_m": -13.379
+          "cum_m": 466.591,
+          "bar_m": -13.622
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1825.143,
-          "bar_m": 310.362
+          "cum_m": 1981.633,
+          "bar_m": 446.412
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 509.506,
-          "bar_m": 70.858
+          "cum_m": 602.62,
+          "bar_m": 164.541
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 528.681,
-          "bar_m": -23.848
+          "cum_m": 524.911,
+          "bar_m": -27.311
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 251.768,
-          "bar_m": -13.735
+          "cum_m": 320.243,
+          "bar_m": -12.74
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 226.425,
-          "bar_m": 78.806
+          "cum_m": 210.278,
+          "bar_m": 78.87
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 73.445,
-          "bar_m": -45.449
+          "cum_m": 397.442,
+          "bar_m": -45.784
         }
       }
     },
@@ -829,58 +818,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": -8600.206,
-          "bar_m": -797.11
+          "cum_m": -14241.792,
+          "bar_m": -188.798
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1434.741,
-          "bar_m": 169.192
+          "cum_m": 1150.395,
+          "bar_m": 161.838
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": 38.013,
-          "bar_m": 71.723
+          "cum_m": -77.608,
+          "bar_m": -221.14
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": -1729.201,
-          "bar_m": -26.596
+          "cum_m": 604.678,
+          "bar_m": -26.653
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 525.271,
-          "bar_m": 47.554
+          "cum_m": 514.142,
+          "bar_m": 47.551
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1691.37,
-          "bar_m": -133.773
+          "cum_m": 1873.482,
+          "bar_m": -108.151
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 501.02,
-          "bar_m": -8.486
+          "cum_m": 594.13,
+          "bar_m": -8.49
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 628.652,
-          "bar_m": 99.971
+          "cum_m": 586.804,
+          "bar_m": 61.893
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 262.94,
-          "bar_m": 11.172
+          "cum_m": 336.705,
+          "bar_m": 16.462
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 239.37,
-          "bar_m": 12.945
+          "cum_m": 223.088,
+          "bar_m": 12.809
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 705.947,
-          "bar_m": 632.502
+          "cum_m": 707.497,
+          "bar_m": 310.054
         }
       }
     },
@@ -890,58 +879,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": -9670.396,
-          "bar_m": -1070.19
+          "cum_m": -14893.046,
+          "bar_m": -651.255
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1523.913,
-          "bar_m": 89.172
+          "cum_m": 1177.891,
+          "bar_m": 27.497
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -146.79,
-          "bar_m": -184.803
+          "cum_m": -276.171,
+          "bar_m": -198.562
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": -1791.449,
-          "bar_m": -62.249
+          "cum_m": 339.082,
+          "bar_m": -265.596
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 301.774,
-          "bar_m": -223.498
+          "cum_m": 466.876,
+          "bar_m": -47.266
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1648.051,
-          "bar_m": -43.319
+          "cum_m": 1954.447,
+          "bar_m": 80.965
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 492.478,
-          "bar_m": -8.542
+          "cum_m": 579.79,
+          "bar_m": -14.34
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 662.699,
-          "bar_m": 34.047
+          "cum_m": 584.637,
+          "bar_m": -2.167
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 314.793,
-          "bar_m": 51.853
+          "cum_m": 354.45,
+          "bar_m": 17.745
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 267.792,
-          "bar_m": 28.422
+          "cum_m": 251.483,
+          "bar_m": 28.396
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 354.93,
-          "bar_m": -351.017
+          "cum_m": 668.214,
+          "bar_m": -39.283
         }
       }
     },
@@ -951,58 +940,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": -6438.841,
-          "bar_m": 3231.556
+          "cum_m": -13204.604,
+          "bar_m": 1688.443
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1814.928,
-          "bar_m": 291.016
+          "cum_m": 1833.51,
+          "bar_m": 655.618
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": 13.766,
-          "bar_m": 160.556
+          "cum_m": 303.197,
+          "bar_m": 579.367
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": -1496.278,
-          "bar_m": 295.172
+          "cum_m": 3635.917,
+          "bar_m": 3296.835
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 378.859,
-          "bar_m": 77.085
+          "cum_m": 467.579,
+          "bar_m": 0.703
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1716.899,
-          "bar_m": 68.848
+          "cum_m": 2131.223,
+          "bar_m": 176.775
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 564.751,
-          "bar_m": 72.273
+          "cum_m": 652.01,
+          "bar_m": 72.22
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 662.46,
-          "bar_m": -0.239
+          "cum_m": 585.344,
+          "bar_m": 0.707
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 319.683,
-          "bar_m": 4.889
+          "cum_m": 345.753,
+          "bar_m": -8.697
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 358.717,
-          "bar_m": 90.925
+          "cum_m": 315.055,
+          "bar_m": 63.572
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 591.665,
-          "bar_m": 236.734
+          "cum_m": 904.945,
+          "bar_m": 236.731
         }
       }
     },
@@ -1012,58 +1001,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 33817.411,
-          "bar_m": 40256.252
+          "cum_m": 6100.907,
+          "bar_m": 19305.51
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1792.614,
-          "bar_m": -22.314
+          "cum_m": 1783.977,
+          "bar_m": -49.533
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": 111.771,
-          "bar_m": 98.004
+          "cum_m": 415.957,
+          "bar_m": 112.76
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 1586.109,
-          "bar_m": 3082.386
+          "cum_m": 6674.307,
+          "bar_m": 3038.39
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 283.597,
-          "bar_m": -95.262
+          "cum_m": 426.194,
+          "bar_m": -41.385
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1873.263,
-          "bar_m": 156.364
+          "cum_m": 2287.427,
+          "bar_m": 156.204
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 567.248,
-          "bar_m": 2.497
+          "cum_m": 679.915,
+          "bar_m": 27.905
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 598.81,
-          "bar_m": -63.65
+          "cum_m": 491.581,
+          "bar_m": -93.762
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 281.647,
-          "bar_m": -38.036
+          "cum_m": 322.665,
+          "bar_m": -23.088
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 385.436,
-          "bar_m": 26.719
+          "cum_m": 325.488,
+          "bar_m": 10.432
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 813.555,
-          "bar_m": 221.89
+          "cum_m": 1126.842,
+          "bar_m": 221.897
         }
       }
     },
@@ -1073,58 +1062,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 33917.247,
-          "bar_m": 99.835
+          "cum_m": 6203.895,
+          "bar_m": 102.988
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1099.419,
-          "bar_m": -693.195
+          "cum_m": 1083.207,
+          "bar_m": -700.77
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -277.338,
-          "bar_m": -389.109
+          "cum_m": -221.376,
+          "bar_m": -637.333
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 1389.097,
-          "bar_m": -197.012
+          "cum_m": 6300.733,
+          "bar_m": -373.574
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 271.013,
-          "bar_m": -12.584
+          "cum_m": 413.304,
+          "bar_m": -12.89
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1809.023,
-          "bar_m": -64.241
+          "cum_m": 2223.131,
+          "bar_m": -64.295
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 511.686,
-          "bar_m": -55.562
+          "cum_m": 624.385,
+          "bar_m": -55.53
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 553.839,
-          "bar_m": -44.972
+          "cum_m": 446.545,
+          "bar_m": -45.036
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 278.263,
-          "bar_m": -3.385
+          "cum_m": 319.358,
+          "bar_m": -3.307
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 355.234,
-          "bar_m": -30.201
+          "cum_m": 262.306,
+          "bar_m": -63.181
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 937.863,
-          "bar_m": 124.308
+          "cum_m": 1362.567,
+          "bar_m": 235.726
         }
       }
     },
@@ -1134,58 +1123,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 34398.75,
-          "bar_m": 481.504
+          "cum_m": 7637.965,
+          "bar_m": 1434.07
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1066.651,
-          "bar_m": -32.768
+          "cum_m": 1055.208,
+          "bar_m": -27.999
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -274.224,
-          "bar_m": 3.114
+          "cum_m": -276.247,
+          "bar_m": -54.87
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 1027.176,
-          "bar_m": -361.921
+          "cum_m": 4511.052,
+          "bar_m": -1789.68
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 277.636,
-          "bar_m": 6.623
+          "cum_m": 418.494,
+          "bar_m": 5.189
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1717.118,
-          "bar_m": -91.905
+          "cum_m": 2131.28,
+          "bar_m": -91.851
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 549.423,
-          "bar_m": 37.736
+          "cum_m": 662.138,
+          "bar_m": 37.753
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 575.11,
-          "bar_m": 21.271
+          "cum_m": 448.92,
+          "bar_m": 2.374
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 287.918,
-          "bar_m": 9.655
+          "cum_m": 382.779,
+          "bar_m": 63.421
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 350.085,
-          "bar_m": -5.149
+          "cum_m": 257.153,
+          "bar_m": -5.153
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": -1321.309,
-          "bar_m": -2259.172
+          "cum_m": 1257.495,
+          "bar_m": -105.072
         }
       }
     },
@@ -1195,58 +1184,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 38789.407,
-          "bar_m": 4390.656
+          "cum_m": 11977.625,
+          "bar_m": 4339.66
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1287.805,
-          "bar_m": 221.154
+          "cum_m": 1276.456,
+          "bar_m": 221.249
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -688.035,
-          "bar_m": -413.811
+          "cum_m": -693.807,
+          "bar_m": -417.561
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 1327.826,
-          "bar_m": 300.65
+          "cum_m": 7718.641,
+          "bar_m": 3207.589
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 382.987,
-          "bar_m": 105.351
+          "cum_m": 524.15,
+          "bar_m": 105.656
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2115.221,
-          "bar_m": 398.103
+          "cum_m": 2114.746,
+          "bar_m": -16.535
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 671.511,
-          "bar_m": 122.088
+          "cum_m": 784.088,
+          "bar_m": 121.95
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 659.966,
-          "bar_m": 84.857
+          "cum_m": 533.767,
+          "bar_m": 84.848
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 306.658,
-          "bar_m": 18.74
+          "cum_m": 401.555,
+          "bar_m": 18.775
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 312.978,
-          "bar_m": -37.107
+          "cum_m": 229.901,
+          "bar_m": -27.252
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": -1188.654,
-          "bar_m": 132.655
+          "cum_m": 1390.187,
+          "bar_m": 132.691
         }
       }
     },
@@ -1256,58 +1245,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 59245.613,
-          "bar_m": 20456.206
+          "cum_m": 14782.236,
+          "bar_m": 2804.611
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1156.781,
-          "bar_m": -131.024
+          "cum_m": 1430.896,
+          "bar_m": 154.439
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -662.33,
-          "bar_m": 25.705
+          "cum_m": -555.833,
+          "bar_m": 137.974
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 2272.165,
-          "bar_m": 944.338
+          "cum_m": 7865.634,
+          "bar_m": 146.993
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 422.903,
-          "bar_m": 39.916
+          "cum_m": 541.546,
+          "bar_m": 17.396
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2284.575,
-          "bar_m": 169.354
+          "cum_m": 2295.142,
+          "bar_m": 180.396
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 699.67,
-          "bar_m": 28.16
+          "cum_m": 889.486,
+          "bar_m": 105.398
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 711.044,
-          "bar_m": 51.078
+          "cum_m": 585.236,
+          "bar_m": 51.469
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 349.923,
-          "bar_m": 43.265
+          "cum_m": 444.803,
+          "bar_m": 43.248
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 309.313,
-          "bar_m": -3.665
+          "cum_m": 246.299,
+          "bar_m": 16.398
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": -1001.079,
-          "bar_m": 187.575
+          "cum_m": 1577.751,
+          "bar_m": 187.565
         }
       }
     },
@@ -1317,58 +1306,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 82292.976,
-          "bar_m": 23047.363
+          "cum_m": 23402.288,
+          "bar_m": 8620.051
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 996.166,
-          "bar_m": -160.615
+          "cum_m": 1270.894,
+          "bar_m": -160.001
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -485.566,
-          "bar_m": 176.764
+          "cum_m": -326.617,
+          "bar_m": 229.217
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 2087.162,
-          "bar_m": -185.003
+          "cum_m": 7763.875,
+          "bar_m": -101.759
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 435.697,
-          "bar_m": 12.794
+          "cum_m": 285.419,
+          "bar_m": -256.126
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2412.172,
-          "bar_m": 127.598
+          "cum_m": 2423.121,
+          "bar_m": 127.98
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 747.549,
-          "bar_m": 47.879
+          "cum_m": 937.385,
+          "bar_m": 47.899
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 698.208,
-          "bar_m": -12.836
+          "cum_m": 572.712,
+          "bar_m": -12.525
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 317.32,
-          "bar_m": -32.603
+          "cum_m": 412.206,
+          "bar_m": -32.597
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 324.685,
-          "bar_m": 15.372
+          "cum_m": 261.479,
+          "bar_m": 15.18
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": -974.755,
-          "bar_m": 26.324
+          "cum_m": 1604.047,
+          "bar_m": 26.295
         }
       }
     },
@@ -1378,58 +1367,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 82649.981,
-          "bar_m": 357.004
+          "cum_m": 23759.15,
+          "bar_m": 356.862
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1161.138,
-          "bar_m": 164.972
+          "cum_m": 1507.691,
+          "bar_m": 236.797
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -582.558,
-          "bar_m": -96.992
+          "cum_m": -423.691,
+          "bar_m": -97.074
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 2129.921,
-          "bar_m": 42.76
+          "cum_m": 6038.675,
+          "bar_m": -1725.199
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 480.881,
-          "bar_m": 45.184
+          "cum_m": 330.589,
+          "bar_m": 45.169
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2588.444,
-          "bar_m": 176.271
+          "cum_m": 2582.017,
+          "bar_m": 158.895
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 685.34,
-          "bar_m": -62.209
+          "cum_m": 875.167,
+          "bar_m": -62.218
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 736.394,
-          "bar_m": 38.185
+          "cum_m": 610.907,
+          "bar_m": 38.196
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 325.173,
-          "bar_m": 7.853
+          "cum_m": 420.048,
+          "bar_m": 7.842
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 382.812,
-          "bar_m": 58.127
+          "cum_m": 359.192,
+          "bar_m": 97.714
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1411.137,
-          "bar_m": 2385.892
+          "cum_m": 1725.918,
+          "bar_m": 121.871
         }
       }
     },
@@ -1439,58 +1428,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 82848.551,
-          "bar_m": 198.571
+          "cum_m": 23957.562,
+          "bar_m": 198.412
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1038.816,
-          "bar_m": -122.323
+          "cum_m": 1690.06,
+          "bar_m": 182.369
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -529.628,
-          "bar_m": 52.93
+          "cum_m": -370.853,
+          "bar_m": 52.837
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 3125.852,
-          "bar_m": 995.931
+          "cum_m": 5999.722,
+          "bar_m": -38.954
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 413.505,
-          "bar_m": -67.376
+          "cum_m": 263.188,
+          "bar_m": -67.401
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2630.984,
-          "bar_m": 42.541
+          "cum_m": 2563.087,
+          "bar_m": -18.93
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 664.925,
-          "bar_m": -20.415
+          "cum_m": 854.771,
+          "bar_m": -20.396
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 704.603,
-          "bar_m": -31.79
+          "cum_m": 551.776,
+          "bar_m": -59.131
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 295.34,
-          "bar_m": -29.833
+          "cum_m": 387.644,
+          "bar_m": -32.404
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 366.589,
-          "bar_m": -16.223
+          "cum_m": 342.958,
+          "bar_m": -16.234
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1435.027,
-          "bar_m": 23.89
+          "cum_m": 1749.866,
+          "bar_m": 23.948
         }
       }
     },
@@ -1500,58 +1489,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 81185.251,
-          "bar_m": -1663.301
+          "cum_m": 24586.409,
+          "bar_m": 628.847
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1095.212,
-          "bar_m": 56.397
+          "cum_m": 1688.89,
+          "bar_m": -1.17
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -298.394,
-          "bar_m": 231.234
+          "cum_m": -139.632,
+          "bar_m": 231.221
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 4752.141,
-          "bar_m": 1626.289
+          "cum_m": 6098.571,
+          "bar_m": 98.85
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 477.119,
-          "bar_m": 63.614
+          "cum_m": 335.059,
+          "bar_m": 71.871
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2298.56,
-          "bar_m": -332.425
+          "cum_m": 2495.346,
+          "bar_m": -67.741
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 644.482,
-          "bar_m": -20.442
+          "cum_m": 834.32,
+          "bar_m": -20.451
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 696.08,
-          "bar_m": -8.523
+          "cum_m": 543.294,
+          "bar_m": -8.482
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 291.287,
-          "bar_m": -4.053
+          "cum_m": 368.811,
+          "bar_m": -18.833
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 352.778,
-          "bar_m": -13.811
+          "cum_m": 329.039,
+          "bar_m": -13.92
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1263.274,
-          "bar_m": -171.753
+          "cum_m": 1578.099,
+          "bar_m": -171.767
         }
       }
     },
@@ -1561,58 +1550,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 81031.163,
-          "bar_m": -154.088
+          "cum_m": 24432.514,
+          "bar_m": -153.895
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1295.794,
-          "bar_m": 200.582
+          "cum_m": 1882.462,
+          "bar_m": 193.572
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -147.16,
-          "bar_m": 151.234
+          "cum_m": 25.633,
+          "bar_m": 165.265
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 7925.517,
-          "bar_m": 3173.376
+          "cum_m": 6169.086,
+          "bar_m": 70.515
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 507.158,
-          "bar_m": 30.039
+          "cum_m": 361.558,
+          "bar_m": 26.499
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2447.526,
-          "bar_m": 148.966
+          "cum_m": 2737.845,
+          "bar_m": 242.5
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 797.908,
-          "bar_m": 153.426
+          "cum_m": 880.045,
+          "bar_m": 45.726
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 728.436,
-          "bar_m": 32.356
+          "cum_m": 575.631,
+          "bar_m": 32.337
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 319.448,
-          "bar_m": 28.162
+          "cum_m": 396.964,
+          "bar_m": 28.153
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 348.931,
-          "bar_m": -3.846
+          "cum_m": 325.232,
+          "bar_m": -3.806
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1414.447,
-          "bar_m": 151.173
+          "cum_m": 3222.95,
+          "bar_m": 1644.851
         }
       }
     },
@@ -1622,58 +1611,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 102739.642,
-          "bar_m": 21708.48
+          "cum_m": 24576.797,
+          "bar_m": 144.284
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 821.716,
-          "bar_m": -474.078
+          "cum_m": 1738.289,
+          "bar_m": -144.172
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -137.878,
-          "bar_m": 9.282
+          "cum_m": 426.235,
+          "bar_m": 400.602
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 7866.951,
-          "bar_m": -58.566
+          "cum_m": 6110.775,
+          "bar_m": -58.311
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 476.255,
-          "bar_m": -30.903
+          "cum_m": 330.629,
+          "bar_m": -30.928
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2466.392,
-          "bar_m": 18.866
+          "cum_m": 2648.149,
+          "bar_m": -89.696
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 807.615,
-          "bar_m": 9.708
+          "cum_m": 889.75,
+          "bar_m": 9.705
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 701.796,
-          "bar_m": -26.64
+          "cum_m": 549.58,
+          "bar_m": -26.051
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 333.378,
-          "bar_m": 13.929
+          "cum_m": 410.881,
+          "bar_m": 13.918
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 356.437,
-          "bar_m": 7.505
+          "cum_m": 332.73,
+          "bar_m": 7.498
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1299.817,
-          "bar_m": -114.63
+          "cum_m": 2380.216,
+          "bar_m": -842.734
         }
       }
     },
@@ -1683,58 +1672,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 103607.572,
-          "bar_m": 867.929
+          "cum_m": 25444.791,
+          "bar_m": 867.994
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1904.564,
-          "bar_m": 1082.848
+          "cum_m": 2922.963,
+          "bar_m": 1184.674
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -164.29,
-          "bar_m": -26.412
+          "cum_m": 480.778,
+          "bar_m": 54.543
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 7940.532,
-          "bar_m": 73.581
+          "cum_m": 6184.212,
+          "bar_m": 73.437
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 430.528,
-          "bar_m": -45.727
+          "cum_m": 329.201,
+          "bar_m": -1.428
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2638.738,
-          "bar_m": 172.346
+          "cum_m": 2810.381,
+          "bar_m": 162.231
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 759.328,
-          "bar_m": -48.287
+          "cum_m": 841.462,
+          "bar_m": -48.288
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 679.151,
-          "bar_m": -22.645
+          "cum_m": 526.945,
+          "bar_m": -22.634
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 352.057,
-          "bar_m": 18.679
+          "cum_m": 392.536,
+          "bar_m": -18.345
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 303.483,
-          "bar_m": -52.954
+          "cum_m": 333.443,
+          "bar_m": 0.713
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1429.504,
-          "bar_m": 129.687
+          "cum_m": 2509.906,
+          "bar_m": 129.689
         }
       }
     },
@@ -1744,58 +1733,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 103789.054,
-          "bar_m": 181.482
+          "cum_m": 25630.565,
+          "bar_m": 185.774
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1930.99,
-          "bar_m": 26.426
+          "cum_m": 2981.119,
+          "bar_m": 58.156
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -2.732,
-          "bar_m": 161.558
+          "cum_m": 853.377,
+          "bar_m": 372.599
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8063.254,
-          "bar_m": 122.722
+          "cum_m": 8088.864,
+          "bar_m": 1904.652
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 474.595,
-          "bar_m": 44.067
+          "cum_m": 373.282,
+          "bar_m": 44.081
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2655.824,
-          "bar_m": 17.086
+          "cum_m": 2802.245,
+          "bar_m": -8.136
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 877.953,
-          "bar_m": 118.625
+          "cum_m": 874.517,
+          "bar_m": 33.055
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 680.887,
-          "bar_m": 1.736
+          "cum_m": 528.707,
+          "bar_m": 1.762
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 370.332,
-          "bar_m": 18.275
+          "cum_m": 410.801,
+          "bar_m": 18.265
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 224.378,
-          "bar_m": -79.105
+          "cum_m": 336.689,
+          "bar_m": 3.247
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1530.179,
-          "bar_m": 100.675
+          "cum_m": 2610.588,
+          "bar_m": 100.682
         }
       }
     },
@@ -1805,58 +1794,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 120885.311,
-          "bar_m": 17096.257
+          "cum_m": 42772.131,
+          "bar_m": 17141.566
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1910.044,
-          "bar_m": -20.946
+          "cum_m": 2984.017,
+          "bar_m": 2.898
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": 24.627,
-          "bar_m": 27.358
+          "cum_m": 880.712,
+          "bar_m": 27.335
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8104.978,
-          "bar_m": 41.725
+          "cum_m": 16076.789,
+          "bar_m": 7987.924
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 516.477,
-          "bar_m": 41.881
+          "cum_m": 386.845,
+          "bar_m": 13.563
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2624.421,
-          "bar_m": -31.403
+          "cum_m": 2770.799,
+          "bar_m": -31.446
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 851.681,
-          "bar_m": -26.272
+          "cum_m": 848.244,
+          "bar_m": -26.273
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 776.846,
-          "bar_m": 95.959
+          "cum_m": 641.342,
+          "bar_m": 112.635
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 329.758,
-          "bar_m": -40.574
+          "cum_m": 394.971,
+          "bar_m": -15.83
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 257.876,
-          "bar_m": 33.498
+          "cum_m": 363.736,
+          "bar_m": 27.047
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1233.162,
-          "bar_m": -297.017
+          "cum_m": 2527.38,
+          "bar_m": -83.208
         }
       }
     },
@@ -1866,58 +1855,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 120289.834,
-          "bar_m": -595.477
+          "cum_m": 42178.51,
+          "bar_m": -593.621
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1927.694,
-          "bar_m": 17.65
+          "cum_m": 3048.69,
+          "bar_m": 64.672
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -1.56,
-          "bar_m": -26.186
+          "cum_m": 854.566,
+          "bar_m": -26.147
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8035.07,
-          "bar_m": -69.908
+          "cum_m": 16006.899,
+          "bar_m": -69.889
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 68.903,
-          "bar_m": -447.574
+          "cum_m": 346.087,
+          "bar_m": -40.758
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2632.522,
-          "bar_m": 8.101
+          "cum_m": 2778.96,
+          "bar_m": 8.162
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 884.701,
-          "bar_m": 33.02
+          "cum_m": 881.377,
+          "bar_m": 33.133
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 796.889,
-          "bar_m": 20.043
+          "cum_m": 664.79,
+          "bar_m": 23.448
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 325.232,
-          "bar_m": -4.526
+          "cum_m": 390.433,
+          "bar_m": -4.538
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 269.695,
-          "bar_m": 11.819
+          "cum_m": 375.58,
+          "bar_m": 11.844
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1144.224,
-          "bar_m": -88.938
+          "cum_m": 2438.466,
+          "bar_m": -88.914
         }
       }
     },
@@ -1927,58 +1916,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 100065.513,
-          "bar_m": -20224.32
+          "cum_m": 44016.817,
+          "bar_m": 1838.307
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 2056.444,
-          "bar_m": 128.749
+          "cum_m": 3290.603,
+          "bar_m": 241.913
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": 214.374,
-          "bar_m": 215.934
+          "cum_m": 1013.813,
+          "bar_m": 159.247
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8075.704,
-          "bar_m": 40.633
+          "cum_m": 16047.514,
+          "bar_m": 40.614
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -1.366,
-          "bar_m": -70.268
+          "cum_m": 249.295,
+          "bar_m": -96.792
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2745.871,
-          "bar_m": 113.348
+          "cum_m": 2891.95,
+          "bar_m": 112.989
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 871.424,
-          "bar_m": -13.277
+          "cum_m": 868.123,
+          "bar_m": -13.254
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 764.323,
-          "bar_m": -32.566
+          "cum_m": 559.305,
+          "bar_m": -105.485
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 317.355,
-          "bar_m": -7.877
+          "cum_m": 382.546,
+          "bar_m": -7.887
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 283.465,
-          "bar_m": 13.771
+          "cum_m": 389.367,
+          "bar_m": 13.787
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1290.639,
-          "bar_m": 146.416
+          "cum_m": 2584.791,
+          "bar_m": 146.325
         }
       }
     },
@@ -1988,58 +1977,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 98970.501,
-          "bar_m": -1095.013
+          "cum_m": 42754.701,
+          "bar_m": -1262.116
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1974.03,
-          "bar_m": -82.413
+          "cum_m": 3135.031,
+          "bar_m": -155.571
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": 179.111,
-          "bar_m": -35.263
+          "cum_m": 949.216,
+          "bar_m": -64.597
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8169.033,
-          "bar_m": 93.33
+          "cum_m": 16142.257,
+          "bar_m": 94.744
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 27.411,
-          "bar_m": 28.777
+          "cum_m": 350.215,
+          "bar_m": 100.92
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2652.873,
-          "bar_m": -92.997
+          "cum_m": 2797.228,
+          "bar_m": -94.722
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 916.334,
-          "bar_m": 44.91
+          "cum_m": 913.052,
+          "bar_m": 44.929
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 757.381,
-          "bar_m": -6.943
+          "cum_m": 552.398,
+          "bar_m": -6.906
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 306.262,
-          "bar_m": -11.093
+          "cum_m": 371.441,
+          "bar_m": -11.105
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 316.989,
-          "bar_m": 33.524
+          "cum_m": 429.378,
+          "bar_m": 40.01
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1248.067,
-          "bar_m": -42.573
+          "cum_m": 2542.22,
+          "bar_m": -42.571
         }
       }
     },
@@ -2049,58 +2038,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 98570.9,
-          "bar_m": -399.6
+          "cum_m": 42352.912,
+          "bar_m": -401.789
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1754.648,
-          "bar_m": -219.382
+          "cum_m": 2868.747,
+          "bar_m": -266.284
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": 68.56,
-          "bar_m": -110.551
+          "cum_m": 838.134,
+          "bar_m": -111.081
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8097.637,
-          "bar_m": -71.396
+          "cum_m": 16070.841,
+          "bar_m": -71.416
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -29.407,
-          "bar_m": -56.818
+          "cum_m": 293.144,
+          "bar_m": -57.07
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2539.652,
-          "bar_m": -113.221
+          "cum_m": 2629.157,
+          "bar_m": -168.071
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 839.768,
-          "bar_m": -76.566
+          "cum_m": 898.34,
+          "bar_m": -14.712
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 515.513,
-          "bar_m": -241.868
+          "cum_m": 381.07,
+          "bar_m": -171.329
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 279.085,
-          "bar_m": -27.178
+          "cum_m": 344.241,
+          "bar_m": -27.201
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 312.406,
-          "bar_m": -4.584
+          "cum_m": 392.252,
+          "bar_m": -37.126
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1172.081,
-          "bar_m": -75.985
+          "cum_m": 2087.912,
+          "bar_m": -454.308
         }
       }
     },
@@ -2110,58 +2099,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 99321.874,
-          "bar_m": 750.974
+          "cum_m": 41998.872,
+          "bar_m": -354.04
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1634.233,
-          "bar_m": -120.415
+          "cum_m": 2746.958,
+          "bar_m": -121.789
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -78.818,
-          "bar_m": -147.378
+          "cum_m": 691.01,
+          "bar_m": -147.125
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8121.836,
-          "bar_m": 24.199
+          "cum_m": 16095.154,
+          "bar_m": 24.313
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -68.485,
-          "bar_m": -39.079
+          "cum_m": 253.13,
+          "bar_m": -40.014
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1876.591,
-          "bar_m": -663.061
+          "cum_m": 2115.975,
+          "bar_m": -513.182
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 798.943,
-          "bar_m": -40.825
+          "cum_m": 857.51,
+          "bar_m": -40.83
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 465.736,
-          "bar_m": -49.776
+          "cum_m": 331.282,
+          "bar_m": -49.788
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 260.508,
-          "bar_m": -18.577
+          "cum_m": 338.984,
+          "bar_m": -5.257
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 275.979,
-          "bar_m": -36.427
+          "cum_m": 355.814,
+          "bar_m": -36.438
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1183.186,
-          "bar_m": 11.104
+          "cum_m": 2098.963,
+          "bar_m": 11.051
         }
       }
     },
@@ -2171,58 +2160,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 98907.416,
-          "bar_m": -414.458
+          "cum_m": 41584.5,
+          "bar_m": -414.372
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1716.414,
-          "bar_m": 82.181
+          "cum_m": 3182.507,
+          "bar_m": 435.549
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -77.151,
-          "bar_m": 1.667
+          "cum_m": 692.715,
+          "bar_m": 1.705
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8235.451,
-          "bar_m": 113.616
+          "cum_m": 16134.067,
+          "bar_m": 38.913
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -59.075,
-          "bar_m": 9.41
+          "cum_m": 262.768,
+          "bar_m": 9.638
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1817.428,
-          "bar_m": -59.163
+          "cum_m": 2243.778,
+          "bar_m": 127.803
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 744.507,
-          "bar_m": -54.436
+          "cum_m": 803.072,
+          "bar_m": -54.438
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 442.126,
-          "bar_m": -23.61
+          "cum_m": 307.656,
+          "bar_m": -23.626
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 364.43,
-          "bar_m": 103.922
+          "cum_m": 342.459,
+          "bar_m": 3.476
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 264.279,
-          "bar_m": -11.7
+          "cum_m": 343.99,
+          "bar_m": -11.824
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1242.571,
-          "bar_m": 59.385
+          "cum_m": 3536.115,
+          "bar_m": 1437.152
         }
       }
     },
@@ -2232,58 +2221,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 99760.447,
-          "bar_m": 853.031
+          "cum_m": 42437.493,
+          "bar_m": 852.992
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 1880.628,
-          "bar_m": 164.214
+          "cum_m": 3346.729,
+          "bar_m": 164.222
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -366.734,
-          "bar_m": -289.583
+          "cum_m": 403.133,
+          "bar_m": -289.582
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8490.529,
-          "bar_m": 255.078
+          "cum_m": 16389.148,
+          "bar_m": 255.081
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -33.768,
-          "bar_m": 25.307
+          "cum_m": 288.095,
+          "bar_m": 25.327
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 1922.967,
-          "bar_m": 105.539
+          "cum_m": 2378.824,
+          "bar_m": 135.045
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 761.258,
-          "bar_m": 16.75
+          "cum_m": 819.823,
+          "bar_m": 16.751
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 449.766,
-          "bar_m": 7.639
+          "cum_m": 355.873,
+          "bar_m": 48.217
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 399.07,
-          "bar_m": 34.64
+          "cum_m": 390.826,
+          "bar_m": 48.367
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 357.43,
-          "bar_m": 93.151
+          "cum_m": 377.055,
+          "bar_m": 33.065
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1366.738,
-          "bar_m": 124.167
+          "cum_m": 3660.323,
+          "bar_m": 124.208
         }
       }
     },
@@ -2293,58 +2282,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 100151.214,
-          "bar_m": 390.767
+          "cum_m": 42828.377,
+          "bar_m": 390.885
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 2189.733,
-          "bar_m": 309.104
+          "cum_m": 3440.386,
+          "bar_m": 93.657
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -305.288,
-          "bar_m": 61.445
+          "cum_m": 464.69,
+          "bar_m": 61.558
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8601.054,
-          "bar_m": 110.525
+          "cum_m": 16499.64,
+          "bar_m": 110.493
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -8.141,
-          "bar_m": 25.627
+          "cum_m": 359.026,
+          "bar_m": 70.931
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2461.13,
-          "bar_m": 538.163
+          "cum_m": 2946.001,
+          "bar_m": 567.177
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 789.905,
-          "bar_m": 28.648
+          "cum_m": 848.46,
+          "bar_m": 28.637
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 468.286,
-          "bar_m": 18.52
+          "cum_m": 374.378,
+          "bar_m": 18.505
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 404.355,
-          "bar_m": 5.285
+          "cum_m": 396.102,
+          "bar_m": 5.276
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 381.693,
-          "bar_m": 24.263
+          "cum_m": 396.79,
+          "bar_m": 19.735
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1267.383,
-          "bar_m": -99.355
+          "cum_m": 3560.952,
+          "bar_m": -99.371
         }
       }
     },
@@ -2354,58 +2343,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 98677.092,
-          "bar_m": -1474.122
+          "cum_m": 41354.192,
+          "bar_m": -1474.185
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 2268.166,
-          "bar_m": 78.434
+          "cum_m": 3518.644,
+          "bar_m": 78.259
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -199.167,
-          "bar_m": 106.121
+          "cum_m": 330.706,
+          "bar_m": -133.985
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8280.027,
-          "bar_m": -321.028
+          "cum_m": 16180.403,
+          "bar_m": -319.237
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 3.261,
-          "bar_m": 11.402
+          "cum_m": 379.174,
+          "bar_m": 20.148
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2351.294,
-          "bar_m": -109.836
+          "cum_m": 2844.467,
+          "bar_m": -101.534
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 748.118,
-          "bar_m": -41.787
+          "cum_m": 806.679,
+          "bar_m": -41.78
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 677.835,
-          "bar_m": 209.549
+          "cum_m": 429.062,
+          "bar_m": 54.684
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 289.805,
-          "bar_m": -114.55
+          "cum_m": 281.543,
+          "bar_m": -114.559
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 344.883,
-          "bar_m": -36.81
+          "cum_m": 275.831,
+          "bar_m": -120.959
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1308.332,
-          "bar_m": 40.949
+          "cum_m": 3601.978,
+          "bar_m": 41.026
         }
       }
     },
@@ -2415,58 +2404,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 98588.246,
-          "bar_m": -88.846
+          "cum_m": 41223.839,
+          "bar_m": -130.353
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 2178.447,
-          "bar_m": -89.719
+          "cum_m": 3463.43,
+          "bar_m": -55.214
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -174.24,
-          "bar_m": 24.927
+          "cum_m": 355.656,
+          "bar_m": 24.951
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8214.3,
-          "bar_m": -65.726
+          "cum_m": 16114.809,
+          "bar_m": -65.594
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 2.219,
-          "bar_m": -1.042
+          "cum_m": 378.124,
+          "bar_m": -1.05
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2397.431,
-          "bar_m": 46.137
+          "cum_m": 2934.091,
+          "bar_m": 89.624
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 785.147,
-          "bar_m": 37.029
+          "cum_m": 843.886,
+          "bar_m": 37.206
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 650.018,
-          "bar_m": -27.817
+          "cum_m": 290.259,
+          "bar_m": -138.803
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 337.106,
-          "bar_m": 47.301
+          "cum_m": 282.761,
+          "bar_m": 1.217
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 328.738,
-          "bar_m": -16.145
+          "cum_m": 259.694,
+          "bar_m": -16.138
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1292.207,
-          "bar_m": -16.126
+          "cum_m": 3585.907,
+          "bar_m": -16.071
         }
       }
     },
@@ -2476,58 +2465,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 99435.856,
-          "bar_m": 847.61
+          "cum_m": 42070.27,
+          "bar_m": 846.432
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 2265.508,
-          "bar_m": 87.061
+          "cum_m": 3549.579,
+          "bar_m": 86.149
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -191.919,
-          "bar_m": -17.68
+          "cum_m": 338.262,
+          "bar_m": -17.395
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8373.024,
-          "bar_m": 158.723
+          "cum_m": 16292.223,
+          "bar_m": 177.414
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 31.359,
-          "bar_m": 29.141
+          "cum_m": 407.174,
+          "bar_m": 29.05
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2636.28,
-          "bar_m": 238.849
+          "cum_m": 3190.418,
+          "bar_m": 256.327
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 784.931,
-          "bar_m": -0.216
+          "cum_m": 843.532,
+          "bar_m": -0.353
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 654.175,
-          "bar_m": 4.157
+          "cum_m": 270.004,
+          "bar_m": -20.255
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 346.193,
-          "bar_m": 9.087
+          "cum_m": 291.856,
+          "bar_m": 9.095
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 413.358,
-          "bar_m": 84.62
+          "cum_m": 276.562,
+          "bar_m": 16.868
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1478.242,
-          "bar_m": 186.035
+          "cum_m": 3771.935,
+          "bar_m": 186.028
         }
       }
     },
@@ -2537,58 +2526,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 99528.879,
-          "bar_m": 93.023
+          "cum_m": 42163.229,
+          "bar_m": 92.959
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 2427.374,
-          "bar_m": 161.867
+          "cum_m": 3671.253,
+          "bar_m": 121.674
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -173.451,
-          "bar_m": 18.468
+          "cum_m": 380.671,
+          "bar_m": 42.409
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8361.56,
-          "bar_m": -11.464
+          "cum_m": 16240.381,
+          "bar_m": -51.842
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 20.694,
-          "bar_m": -10.665
+          "cum_m": 396.405,
+          "bar_m": -10.769
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2685.215,
-          "bar_m": 48.935
+          "cum_m": 3207.016,
+          "bar_m": 16.598
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 818.165,
-          "bar_m": 33.234
+          "cum_m": 876.741,
+          "bar_m": 33.208
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 777.633,
-          "bar_m": 123.459
+          "cum_m": 314.69,
+          "bar_m": 44.686
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 342.841,
-          "bar_m": -3.352
+          "cum_m": 288.497,
+          "bar_m": -3.358
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 412.311,
-          "bar_m": -1.048
+          "cum_m": 346.106,
+          "bar_m": 69.544
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1459.539,
-          "bar_m": -18.703
+          "cum_m": 3753.243,
+          "bar_m": -18.692
         }
       }
     },
@@ -2598,58 +2587,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 102229.498,
-          "bar_m": 2700.62
+          "cum_m": 44867.416,
+          "bar_m": 2704.187
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 3096.467,
-          "bar_m": 669.092
+          "cum_m": 3734.366,
+          "bar_m": 63.113
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -261.158,
-          "bar_m": -87.707
+          "cum_m": 292.311,
+          "bar_m": -88.36
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8285.224,
-          "bar_m": -76.336
+          "cum_m": 15956.787,
+          "bar_m": -283.594
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -33.938,
-          "bar_m": -54.633
+          "cum_m": 341.706,
+          "bar_m": -54.699
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2705.094,
-          "bar_m": 19.879
+          "cum_m": 3705.837,
+          "bar_m": 498.821
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 820.225,
-          "bar_m": 2.06
+          "cum_m": 878.785,
+          "bar_m": 2.044
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 818.126,
-          "bar_m": 40.493
+          "cum_m": 355.185,
+          "bar_m": 40.495
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 317.112,
-          "bar_m": -25.729
+          "cum_m": 262.778,
+          "bar_m": -25.719
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 418.039,
-          "bar_m": 5.728
+          "cum_m": 350.818,
+          "bar_m": 4.712
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1411.291,
-          "bar_m": -48.247
+          "cum_m": 3705.014,
+          "bar_m": -48.23
         }
       }
     },
@@ -2659,58 +2648,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 102375.173,
-          "bar_m": 145.675
+          "cum_m": 45010.697,
+          "bar_m": 143.281
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 2995.551,
-          "bar_m": -100.915
+          "cum_m": 3635.698,
+          "bar_m": -98.668
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -187.649,
-          "bar_m": 73.509
+          "cum_m": 366.83,
+          "bar_m": 74.519
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8378.655,
-          "bar_m": 93.431
+          "cum_m": 16050.237,
+          "bar_m": 93.451
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 15.46,
-          "bar_m": 49.399
+          "cum_m": 391.237,
+          "bar_m": 49.531
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2745.537,
-          "bar_m": 40.443
+          "cum_m": 3659.861,
+          "bar_m": -45.976
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 835.46,
-          "bar_m": 15.235
+          "cum_m": 872.214,
+          "bar_m": -6.571
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 819.384,
-          "bar_m": 1.258
+          "cum_m": 356.473,
+          "bar_m": 1.288
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 351.267,
-          "bar_m": 34.155
+          "cum_m": 296.949,
+          "bar_m": 34.171
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 396.425,
-          "bar_m": -21.614
+          "cum_m": 329.206,
+          "bar_m": -21.612
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1508.478,
-          "bar_m": 97.186
+          "cum_m": 3802.195,
+          "bar_m": 97.181
         }
       }
     },
@@ -2720,58 +2709,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 102148.164,
-          "bar_m": -227.009
+          "cum_m": 44700.555,
+          "bar_m": -310.141
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 2932.522,
-          "bar_m": -63.029
+          "cum_m": 3562.83,
+          "bar_m": -72.868
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -431.425,
-          "bar_m": -243.776
+          "cum_m": 161.08,
+          "bar_m": -205.75
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8259.911,
-          "bar_m": -118.744
+          "cum_m": 15931.481,
+          "bar_m": -118.756
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": 27.5,
-          "bar_m": 12.04
+          "cum_m": 333.928,
+          "bar_m": -57.308
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 2662.479,
-          "bar_m": -83.057
+          "cum_m": 3578.112,
+          "bar_m": -81.748
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 798.923,
-          "bar_m": -36.538
+          "cum_m": 835.7,
+          "bar_m": -36.514
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 819.889,
-          "bar_m": 0.505
+          "cum_m": 356.951,
+          "bar_m": 0.478
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 343.182,
-          "bar_m": -8.085
+          "cum_m": 288.879,
+          "bar_m": -8.07
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 382.813,
-          "bar_m": -13.612
+          "cum_m": 315.584,
+          "bar_m": -13.622
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1382.225,
-          "bar_m": -126.253
+          "cum_m": 3675.95,
+          "bar_m": -126.245
         }
       }
     },
@@ -2781,58 +2770,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 102423.111,
-          "bar_m": 274.947
+          "cum_m": 44975.496,
+          "bar_m": 274.94
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 2954.654,
-          "bar_m": 22.131
+          "cum_m": 3585.088,
+          "bar_m": 22.258
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -165.059,
-          "bar_m": 266.366
+          "cum_m": 504.485,
+          "bar_m": 343.404
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8177.742,
-          "bar_m": -82.169
+          "cum_m": 15850.307,
+          "bar_m": -81.174
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -119.179,
-          "bar_m": -146.679
+          "cum_m": 308.431,
+          "bar_m": -25.497
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 3493.935,
-          "bar_m": 831.455
+          "cum_m": 4409.974,
+          "bar_m": 831.862
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 775.013,
-          "bar_m": -23.91
+          "cum_m": 733.016,
+          "bar_m": -102.684
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 715.045,
-          "bar_m": -104.844
+          "cum_m": 324.966,
+          "bar_m": -31.985
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 336.235,
-          "bar_m": -6.947
+          "cum_m": 400.078,
+          "bar_m": 111.199
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 421.298,
-          "bar_m": 38.485
+          "cum_m": 354.071,
+          "bar_m": 38.487
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1374.825,
-          "bar_m": -7.4
+          "cum_m": 3668.555,
+          "bar_m": -7.395
         }
       }
     },
@@ -2842,58 +2831,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 130606.324,
-          "bar_m": 28183.213
+          "cum_m": 45320.831,
+          "bar_m": 345.335
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 3058.754,
-          "bar_m": 104.1
+          "cum_m": 3633.869,
+          "bar_m": 48.781
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -32.174,
-          "bar_m": 132.885
+          "cum_m": 500.622,
+          "bar_m": -3.863
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8139.804,
-          "bar_m": -37.938
+          "cum_m": 20061.059,
+          "bar_m": 4210.752
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -93.327,
-          "bar_m": 25.852
+          "cum_m": 334.318,
+          "bar_m": 25.886
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 3546.58,
-          "bar_m": 52.645
+          "cum_m": 4187.028,
+          "bar_m": -222.946
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 793.392,
-          "bar_m": 18.379
+          "cum_m": 751.405,
+          "bar_m": 18.389
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 689.127,
-          "bar_m": -25.918
+          "cum_m": 321.669,
+          "bar_m": -3.296
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 360.608,
-          "bar_m": 24.373
+          "cum_m": 424.455,
+          "bar_m": 24.377
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 423.645,
-          "bar_m": 2.347
+          "cum_m": 356.151,
+          "bar_m": 2.08
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1424.409,
-          "bar_m": 49.584
+          "cum_m": 3718.154,
+          "bar_m": 49.6
         }
       }
     },
@@ -2903,58 +2892,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 130866.907,
-          "bar_m": 260.583
+          "cum_m": 45606.436,
+          "bar_m": 285.604
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 3117.821,
-          "bar_m": 59.067
+          "cum_m": 3620.899,
+          "bar_m": -12.97
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -58.945,
-          "bar_m": -26.771
+          "cum_m": 473.811,
+          "bar_m": -26.811
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8142.544,
-          "bar_m": 2.74
+          "cum_m": 20059.688,
+          "bar_m": -1.371
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -152.484,
-          "bar_m": -59.156
+          "cum_m": 295.799,
+          "bar_m": -38.518
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 3575.46,
-          "bar_m": 28.881
+          "cum_m": 4010.031,
+          "bar_m": -176.998
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 44.407,
-          "bar_m": -748.985
+          "cum_m": 685.678,
+          "bar_m": -65.727
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 677.322,
-          "bar_m": -11.804
+          "cum_m": 345.548,
+          "bar_m": 23.878
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 345.117,
-          "bar_m": -15.491
+          "cum_m": 409.028,
+          "bar_m": -15.427
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 402.565,
-          "bar_m": -21.079
+          "cum_m": 335.07,
+          "bar_m": -21.08
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1430.882,
-          "bar_m": 6.473
+          "cum_m": 3724.623,
+          "bar_m": 6.468
         }
       }
     },
@@ -2964,58 +2953,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 131290.245,
-          "bar_m": 423.338
+          "cum_m": 47178.09,
+          "bar_m": 1571.654
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 2948.12,
-          "bar_m": -169.7
+          "cum_m": 3568.944,
+          "bar_m": -51.955
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": 17.36,
-          "bar_m": 76.305
+          "cum_m": 410.328,
+          "bar_m": -63.483
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8150.487,
-          "bar_m": 7.943
+          "cum_m": 20067.55,
+          "bar_m": 7.861
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -135.309,
-          "bar_m": 17.175
+          "cum_m": 312.74,
+          "bar_m": 16.941
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 3649.648,
-          "bar_m": 74.188
+          "cum_m": 4083.89,
+          "bar_m": 73.86
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 94.602,
-          "bar_m": 50.195
+          "cum_m": 662.88,
+          "bar_m": -22.798
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 805.225,
-          "bar_m": 127.903
+          "cum_m": 396.902,
+          "bar_m": 51.354
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 332.77,
-          "bar_m": -12.346
+          "cum_m": 354.149,
+          "bar_m": -54.879
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 410.184,
-          "bar_m": 7.619
+          "cum_m": 342.69,
+          "bar_m": 7.62
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1454.702,
-          "bar_m": 23.82
+          "cum_m": 3748.437,
+          "bar_m": 23.814
         }
       }
     },
@@ -3025,58 +3014,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 130502.32,
-          "bar_m": -787.925
+          "cum_m": 46387.61,
+          "bar_m": -790.48
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 2687.753,
-          "bar_m": -260.368
+          "cum_m": 3198.671,
+          "bar_m": -370.273
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -40.794,
-          "bar_m": -58.153
+          "cum_m": 447.338,
+          "bar_m": 37.011
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 8081.138,
-          "bar_m": -69.349
+          "cum_m": 19984.413,
+          "bar_m": -83.137
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -305.229,
-          "bar_m": -169.921
+          "cum_m": 139.186,
+          "bar_m": -173.554
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 3600.971,
-          "bar_m": -48.677
+          "cum_m": 4039.39,
+          "bar_m": -44.501
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 123.326,
-          "bar_m": 28.723
+          "cum_m": 694.938,
+          "bar_m": 32.058
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 768.503,
-          "bar_m": -36.722
+          "cum_m": 358.475,
+          "bar_m": -38.427
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 298.256,
-          "bar_m": -34.514
+          "cum_m": 316.002,
+          "bar_m": -38.147
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 366.669,
-          "bar_m": -43.515
+          "cum_m": 288.788,
+          "bar_m": -53.902
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1634.358,
-          "bar_m": 179.656
+          "cum_m": 3925.895,
+          "bar_m": 177.458
         }
       }
     },
@@ -3086,58 +3075,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 130138.551,
-          "bar_m": -363.769
+          "cum_m": 46013.714,
+          "bar_m": -373.896
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 2644.563,
-          "bar_m": -43.19
+          "cum_m": 3152.14,
+          "bar_m": -46.531
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -62.114,
-          "bar_m": -21.32
+          "cum_m": 430.955,
+          "bar_m": -16.383
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 7985.087,
-          "bar_m": -96.051
+          "cum_m": 19885.038,
+          "bar_m": -99.375
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -331.863,
-          "bar_m": -26.634
+          "cum_m": 112.212,
+          "bar_m": -26.973
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 3576.924,
-          "bar_m": -24.047
+          "cum_m": 4018.783,
+          "bar_m": -20.606
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 83.574,
-          "bar_m": -39.752
+          "cum_m": 652.93,
+          "bar_m": -42.008
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 777.087,
-          "bar_m": 8.583
+          "cum_m": 366.984,
+          "bar_m": 8.509
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 270.517,
-          "bar_m": -27.739
+          "cum_m": 290.024,
+          "bar_m": -25.978
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 359.404,
-          "bar_m": -7.265
+          "cum_m": 353.385,
+          "bar_m": 64.597
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1617.934,
-          "bar_m": -16.424
+          "cum_m": 3908.5,
+          "bar_m": -17.395
         }
       }
     },
@@ -3147,58 +3136,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 129468.836,
-          "bar_m": -669.715
+          "cum_m": 45398.055,
+          "bar_m": -615.659
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 2557.014,
-          "bar_m": -87.549
+          "cum_m": 2988.274,
+          "bar_m": -163.865
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -158.774,
-          "bar_m": -96.66
+          "cum_m": 340.714,
+          "bar_m": -90.241
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 7926.569,
-          "bar_m": -58.518
+          "cum_m": 19824.683,
+          "bar_m": -60.355
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -349.302,
-          "bar_m": -17.439
+          "cum_m": 95.452,
+          "bar_m": -16.76
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 3494.586,
-          "bar_m": -82.339
+          "cum_m": 3737.445,
+          "bar_m": -281.338
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 63.032,
-          "bar_m": -20.542
+          "cum_m": 561.718,
+          "bar_m": -91.211
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 808.389,
-          "bar_m": 31.302
+          "cum_m": 395.994,
+          "bar_m": 29.01
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 285.911,
-          "bar_m": 15.394
+          "cum_m": 299.849,
+          "bar_m": 9.824
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 303.553,
-          "bar_m": -55.851
+          "cum_m": 319.439,
+          "bar_m": -33.946
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1649.129,
-          "bar_m": 31.195
+          "cum_m": 3934.965,
+          "bar_m": 26.465
         }
       }
     },
@@ -3208,58 +3197,58 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 129215.431,
-          "bar_m": -253.406
+          "cum_m": 45372.344,
+          "bar_m": -25.711
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 2485.712,
-          "bar_m": -71.302
+          "cum_m": 2923.562,
+          "bar_m": -64.712
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -229.259,
-          "bar_m": -70.485
+          "cum_m": 261.912,
+          "bar_m": -78.803
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 7926.171,
-          "bar_m": -0.397
+          "cum_m": 19551.136,
+          "bar_m": -273.547
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -381.636,
-          "bar_m": -32.334
+          "cum_m": 60.671,
+          "bar_m": -34.781
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 3484.049,
-          "bar_m": -10.537
+          "cum_m": 3737.436,
+          "bar_m": -0.009
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 66.848,
-          "bar_m": 3.816
+          "cum_m": 628.912,
+          "bar_m": 67.194
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 825.036,
-          "bar_m": 16.647
+          "cum_m": 421.171,
+          "bar_m": 25.177
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 273.273,
-          "bar_m": -12.638
+          "cum_m": 248.264,
+          "bar_m": -51.585
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 288.066,
-          "bar_m": -15.487
+          "cum_m": 298.313,
+          "bar_m": -21.127
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1689.02,
-          "bar_m": 39.89
+          "cum_m": 3980.017,
+          "bar_m": 45.052
         }
       }
     },
@@ -3269,120 +3258,1645 @@
       "sectors": {
         "Information Technology": {
           "zh": "科技",
-          "cum_m": 129215.431,
-          "bar_m": 0.0
+          "cum_m": 45534.738,
+          "bar_m": 162.394
         },
         "Financials": {
           "zh": "金融",
-          "cum_m": 2485.712,
-          "bar_m": 0.0
+          "cum_m": 3404.206,
+          "bar_m": 480.645
         },
         "Health Care": {
           "zh": "醫療保健",
-          "cum_m": -229.259,
-          "bar_m": 0.0
+          "cum_m": 518.805,
+          "bar_m": 256.893
         },
         "Consumer Discretionary": {
           "zh": "非必需消費",
-          "cum_m": 7926.171,
-          "bar_m": 0.0
+          "cum_m": 19661.016,
+          "bar_m": 109.881
         },
         "Consumer Staples": {
           "zh": "必需消費",
-          "cum_m": -381.636,
-          "bar_m": 0.0
+          "cum_m": 103.484,
+          "bar_m": 42.813
         },
         "Industrials": {
           "zh": "工業",
-          "cum_m": 3484.049,
-          "bar_m": 0.0
+          "cum_m": 3910.218,
+          "bar_m": 172.782
         },
         "Energy": {
           "zh": "能源",
-          "cum_m": 66.848,
-          "bar_m": 0.0
+          "cum_m": 669.532,
+          "bar_m": 40.62
         },
         "Utilities": {
           "zh": "公用事業",
-          "cum_m": 825.036,
-          "bar_m": 0.0
+          "cum_m": 456.82,
+          "bar_m": 35.649
         },
         "Real Estate": {
           "zh": "房地產",
-          "cum_m": 273.273,
-          "bar_m": 0.0
+          "cum_m": 275.978,
+          "bar_m": 27.714
         },
         "Materials": {
           "zh": "材料",
-          "cum_m": 288.066,
-          "bar_m": 0.0
+          "cum_m": 292.062,
+          "bar_m": -6.25
         },
         "Communication Services": {
           "zh": "通訊服務",
-          "cum_m": 1689.02,
-          "bar_m": 0.0
+          "cum_m": 3939.866,
+          "bar_m": -40.151
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 13:55",
+      "clock": "13:55",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 45433.783,
+          "bar_m": -100.955
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 3338.289,
+          "bar_m": -65.917
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 456.81,
+          "bar_m": -61.994
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 19588.189,
+          "bar_m": -72.828
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": 118.89,
+          "bar_m": 15.407
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 3836.176,
+          "bar_m": -74.043
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 695.757,
+          "bar_m": 26.225
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 661.457,
+          "bar_m": 204.637
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 268.902,
+          "bar_m": -7.076
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 278.971,
+          "bar_m": -13.091
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3904.281,
+          "bar_m": -35.585
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 14:00",
+      "clock": "14:00",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 45746.121,
+          "bar_m": 312.338
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 3153.728,
+          "bar_m": -184.562
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 281.788,
+          "bar_m": -175.023
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 19448.198,
+          "bar_m": -139.991
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -20.589,
+          "bar_m": -139.479
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 3743.245,
+          "bar_m": -92.931
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 718.618,
+          "bar_m": 22.861
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 641.8,
+          "bar_m": -19.657
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 247.692,
+          "bar_m": -21.211
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 233.12,
+          "bar_m": -45.851
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3760.308,
+          "bar_m": -143.973
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 14:05",
+      "clock": "14:05",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 43365.136,
+          "bar_m": -2380.985
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 3082.5,
+          "bar_m": -71.228
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 304.386,
+          "bar_m": 22.598
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 19442.908,
+          "bar_m": -5.289
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": 77.838,
+          "bar_m": 98.427
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 3751.303,
+          "bar_m": 8.058
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 762.27,
+          "bar_m": 43.651
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 893.75,
+          "bar_m": 251.95
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 283.886,
+          "bar_m": 36.194
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 235.37,
+          "bar_m": 2.25
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3804.222,
+          "bar_m": 43.914
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 14:10",
+      "clock": "14:10",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 44175.269,
+          "bar_m": 810.133
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 3924.738,
+          "bar_m": 842.238
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 62.942,
+          "bar_m": -241.444
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 19498.96,
+          "bar_m": 56.051
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": 90.874,
+          "bar_m": 13.036
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 3816.17,
+          "bar_m": 64.868
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 742.326,
+          "bar_m": -19.943
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 946.769,
+          "bar_m": 53.019
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 318.309,
+          "bar_m": 34.423
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 278.57,
+          "bar_m": 43.2
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3861.042,
+          "bar_m": 56.821
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 14:15",
+      "clock": "14:15",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 44485.616,
+          "bar_m": 310.347
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 3635.981,
+          "bar_m": -288.757
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 33.236,
+          "bar_m": -29.706
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 19555.694,
+          "bar_m": 56.734
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": 137.649,
+          "bar_m": 46.775
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 3819.37,
+          "bar_m": 3.199
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 756.231,
+          "bar_m": 13.905
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 887.725,
+          "bar_m": -59.044
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 343.72,
+          "bar_m": 25.412
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 333.54,
+          "bar_m": 54.969
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3878.252,
+          "bar_m": 17.21
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 14:20",
+      "clock": "14:20",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 44485.151,
+          "bar_m": -0.466
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4066.19,
+          "bar_m": 430.21
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 46.029,
+          "bar_m": 12.793
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 19518.302,
+          "bar_m": -37.391
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": 117.931,
+          "bar_m": -19.718
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 3609.825,
+          "bar_m": -209.545
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 758.358,
+          "bar_m": 2.127
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 882.514,
+          "bar_m": -5.211
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 348.768,
+          "bar_m": 5.048
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 336.203,
+          "bar_m": 2.664
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3884.753,
+          "bar_m": 6.501
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 14:25",
+      "clock": "14:25",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 35256.12,
+          "bar_m": -9229.031
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4060.849,
+          "bar_m": -5.341
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": -462.747,
+          "bar_m": -508.775
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 19432.338,
+          "bar_m": -85.965
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": 60.425,
+          "bar_m": -57.506
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 3540.156,
+          "bar_m": -69.669
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 804.673,
+          "bar_m": 46.314
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 865.349,
+          "bar_m": -17.166
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 317.184,
+          "bar_m": -31.585
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 326.478,
+          "bar_m": -9.726
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3816.908,
+          "bar_m": -67.845
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 14:30",
+      "clock": "14:30",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 36367.867,
+          "bar_m": 1111.747
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4002.002,
+          "bar_m": -58.848
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": -589.255,
+          "bar_m": -126.509
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 21681.374,
+          "bar_m": 2249.037
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -116.656,
+          "bar_m": -177.081
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 3460.835,
+          "bar_m": -79.321
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 790.485,
+          "bar_m": -14.188
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 739.161,
+          "bar_m": -126.187
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 324.008,
+          "bar_m": 6.825
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 310.337,
+          "bar_m": -16.141
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3882.119,
+          "bar_m": 65.211
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 14:35",
+      "clock": "14:35",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 37099.184,
+          "bar_m": 731.317
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4160.794,
+          "bar_m": 158.792
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": -226.888,
+          "bar_m": 362.368
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 22055.743,
+          "bar_m": 374.368
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -624.916,
+          "bar_m": -508.26
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 3585.808,
+          "bar_m": 124.974
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 769.027,
+          "bar_m": -21.458
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 722.154,
+          "bar_m": -17.007
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 345.418,
+          "bar_m": 21.41
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 325.478,
+          "bar_m": 15.141
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3975.498,
+          "bar_m": 93.379
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 14:40",
+      "clock": "14:40",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 38297.342,
+          "bar_m": 1198.158
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4363.328,
+          "bar_m": 202.534
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": -40.417,
+          "bar_m": 186.471
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 22285.436,
+          "bar_m": 229.693
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -548.58,
+          "bar_m": 76.336
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 4537.748,
+          "bar_m": 951.94
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 818.068,
+          "bar_m": 49.042
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 766.306,
+          "bar_m": 44.152
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 456.547,
+          "bar_m": 111.128
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 371.262,
+          "bar_m": 45.784
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 4065.249,
+          "bar_m": 89.751
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 14:45",
+      "clock": "14:45",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 27326.034,
+          "bar_m": -10971.308
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 3976.288,
+          "bar_m": -387.04
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": -68.368,
+          "bar_m": -27.951
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 22382.411,
+          "bar_m": 96.974
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -401.847,
+          "bar_m": 146.733
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 4328.519,
+          "bar_m": -209.229
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 808.375,
+          "bar_m": -9.694
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 770.71,
+          "bar_m": 4.404
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 487.883,
+          "bar_m": 31.336
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 388.848,
+          "bar_m": 17.586
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 4010.163,
+          "bar_m": -55.085
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 14:50",
+      "clock": "14:50",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 57626.668,
+          "bar_m": 30300.634
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4334.779,
+          "bar_m": 358.492
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 99.067,
+          "bar_m": 167.435
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 22498.113,
+          "bar_m": 115.703
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -373.617,
+          "bar_m": 28.229
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 4432.392,
+          "bar_m": 103.873
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 811.013,
+          "bar_m": 2.639
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 746.022,
+          "bar_m": -24.688
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 511.12,
+          "bar_m": 23.238
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 668.914,
+          "bar_m": 280.066
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 4123.854,
+          "bar_m": 113.69
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 14:55",
+      "clock": "14:55",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 58756.872,
+          "bar_m": 1130.204
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4409.931,
+          "bar_m": 75.152
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 131.438,
+          "bar_m": 32.372
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 22564.577,
+          "bar_m": 66.463
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -399.954,
+          "bar_m": -26.337
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 6135.4,
+          "bar_m": 1703.008
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 827.103,
+          "bar_m": 16.09
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 808.321,
+          "bar_m": 62.299
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 503.393,
+          "bar_m": -7.727
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 684.4,
+          "bar_m": 15.486
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 8158.755,
+          "bar_m": 4034.901
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 15:00",
+      "clock": "15:00",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 59028.638,
+          "bar_m": 271.766
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4402.853,
+          "bar_m": -7.077
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 199.034,
+          "bar_m": 67.595
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 22687.387,
+          "bar_m": 122.81
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -409.729,
+          "bar_m": -9.775
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 6310.396,
+          "bar_m": 174.997
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 786.478,
+          "bar_m": -40.626
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 833.602,
+          "bar_m": 25.281
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 490.263,
+          "bar_m": -13.13
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 718.031,
+          "bar_m": 33.631
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 8109.916,
+          "bar_m": -48.839
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 15:05",
+      "clock": "15:05",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 58613.199,
+          "bar_m": -415.439
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4245.981,
+          "bar_m": -156.873
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 77.4,
+          "bar_m": -121.634
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 22824.566,
+          "bar_m": 137.18
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -382.239,
+          "bar_m": 27.491
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 6307.595,
+          "bar_m": -2.802
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 758.811,
+          "bar_m": -27.666
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 851.842,
+          "bar_m": 18.241
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 521.903,
+          "bar_m": 31.64
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 639.692,
+          "bar_m": -78.339
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 8153.525,
+          "bar_m": 43.609
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 15:10",
+      "clock": "15:10",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 60982.253,
+          "bar_m": 2369.054
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4603.94,
+          "bar_m": 357.96
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 235.988,
+          "bar_m": 158.588
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 22777.531,
+          "bar_m": -47.036
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -274.161,
+          "bar_m": 108.077
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 6520.545,
+          "bar_m": 212.951
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 750.307,
+          "bar_m": -8.504
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 891.117,
+          "bar_m": 39.275
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 494.828,
+          "bar_m": -27.076
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 629.889,
+          "bar_m": -9.804
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 7995.79,
+          "bar_m": -157.735
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 15:15",
+      "clock": "15:15",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 61119.692,
+          "bar_m": 137.439
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4532.479,
+          "bar_m": -71.462
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 236.254,
+          "bar_m": 0.266
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 22446.932,
+          "bar_m": -330.598
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -382.143,
+          "bar_m": -107.982
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 6624.032,
+          "bar_m": 103.487
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 717.107,
+          "bar_m": -33.201
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 911.255,
+          "bar_m": 20.138
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 484.722,
+          "bar_m": -10.106
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 627.374,
+          "bar_m": -2.515
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3256.343,
+          "bar_m": -4739.447
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 15:20",
+      "clock": "15:20",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 61845.29,
+          "bar_m": 725.598
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4559.83,
+          "bar_m": 27.351
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 368.417,
+          "bar_m": 132.163
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 22571.388,
+          "bar_m": 124.456
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -376.323,
+          "bar_m": 5.82
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 6634.787,
+          "bar_m": 10.755
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 750.609,
+          "bar_m": 33.503
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 937.889,
+          "bar_m": 26.634
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 509.591,
+          "bar_m": 24.869
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 632.651,
+          "bar_m": 5.277
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3280.579,
+          "bar_m": 24.236
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 15:25",
+      "clock": "15:25",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 62711.235,
+          "bar_m": 865.945
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4718.49,
+          "bar_m": 158.66
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 952.035,
+          "bar_m": 583.618
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 18422.542,
+          "bar_m": -4148.846
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -277.571,
+          "bar_m": 98.751
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 6875.866,
+          "bar_m": 241.08
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 848.391,
+          "bar_m": 97.781
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 1054.689,
+          "bar_m": 116.8
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 566.55,
+          "bar_m": 56.959
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 694.869,
+          "bar_m": 62.218
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3440.846,
+          "bar_m": 160.267
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 15:30",
+      "clock": "15:30",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 60906.638,
+          "bar_m": -1804.596
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4823.025,
+          "bar_m": 104.535
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 1151.207,
+          "bar_m": 199.173
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 18482.215,
+          "bar_m": 59.674
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -221.468,
+          "bar_m": 56.104
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 6247.955,
+          "bar_m": -627.911
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 762.419,
+          "bar_m": -85.972
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 1042.411,
+          "bar_m": -12.278
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 503.485,
+          "bar_m": -63.065
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 660.88,
+          "bar_m": -33.989
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3402.522,
+          "bar_m": -38.324
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 15:35",
+      "clock": "15:35",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 60022.316,
+          "bar_m": -884.322
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4673.847,
+          "bar_m": -149.179
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 982.743,
+          "bar_m": -168.465
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 18421.31,
+          "bar_m": -60.905
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -449.538,
+          "bar_m": -228.071
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 5789.114,
+          "bar_m": -458.842
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 729.491,
+          "bar_m": -32.927
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 1025.99,
+          "bar_m": -16.421
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 452.725,
+          "bar_m": -50.76
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 663.628,
+          "bar_m": 2.748
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3256.684,
+          "bar_m": -145.839
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 15:40",
+      "clock": "15:40",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 59404.709,
+          "bar_m": -617.607
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4484.621,
+          "bar_m": -189.225
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 772.372,
+          "bar_m": -210.371
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 18287.488,
+          "bar_m": -133.823
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -403.795,
+          "bar_m": 45.743
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 5648.881,
+          "bar_m": -140.233
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 707.205,
+          "bar_m": -22.286
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 930.517,
+          "bar_m": -95.473
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 376.981,
+          "bar_m": -75.744
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 295.423,
+          "bar_m": -368.205
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3216.894,
+          "bar_m": -39.789
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 15:45",
+      "clock": "15:45",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 58005.42,
+          "bar_m": -1399.289
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 4726.111,
+          "bar_m": 241.489
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 979.59,
+          "bar_m": 207.218
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 18447.287,
+          "bar_m": 159.799
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -266.605,
+          "bar_m": 137.191
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 5658.503,
+          "bar_m": 9.622
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 732.489,
+          "bar_m": 25.284
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 1009.288,
+          "bar_m": 78.771
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 478.071,
+          "bar_m": 101.09
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 319.826,
+          "bar_m": 24.403
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3341.032,
+          "bar_m": 124.138
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 15:50",
+      "clock": "15:50",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 59371.259,
+          "bar_m": 1365.839
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 5073.175,
+          "bar_m": 347.065
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 847.003,
+          "bar_m": -132.587
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 18320.108,
+          "bar_m": -127.179
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": -312.189,
+          "bar_m": -45.584
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 5773.381,
+          "bar_m": 114.878
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 685.661,
+          "bar_m": -46.828
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 1142.746,
+          "bar_m": 133.458
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 561.573,
+          "bar_m": 83.503
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 458.798,
+          "bar_m": 138.972
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 3364.927,
+          "bar_m": 23.895
+        }
+      }
+    },
+    {
+      "timestamp_et": "2026-12-17 15:55",
+      "clock": "15:55",
+      "sectors": {
+        "Information Technology": {
+          "zh": "科技",
+          "cum_m": 71202.584,
+          "bar_m": 11831.325
+        },
+        "Financials": {
+          "zh": "金融",
+          "cum_m": 7937.755,
+          "bar_m": 2864.58
+        },
+        "Health Care": {
+          "zh": "醫療保健",
+          "cum_m": 2426.092,
+          "bar_m": 1579.089
+        },
+        "Consumer Discretionary": {
+          "zh": "非必需消費",
+          "cum_m": 20592.536,
+          "bar_m": 2272.428
+        },
+        "Consumer Staples": {
+          "zh": "必需消費",
+          "cum_m": 251.296,
+          "bar_m": 563.485
+        },
+        "Industrials": {
+          "zh": "工業",
+          "cum_m": 7853.06,
+          "bar_m": 2079.68
+        },
+        "Energy": {
+          "zh": "能源",
+          "cum_m": 1433.0,
+          "bar_m": 747.34
+        },
+        "Utilities": {
+          "zh": "公用事業",
+          "cum_m": 1848.927,
+          "bar_m": 706.181
+        },
+        "Real Estate": {
+          "zh": "房地產",
+          "cum_m": 1135.898,
+          "bar_m": 574.325
+        },
+        "Materials": {
+          "zh": "材料",
+          "cum_m": 775.097,
+          "bar_m": 316.299
+        },
+        "Communication Services": {
+          "zh": "通訊服務",
+          "cum_m": 4911.548,
+          "bar_m": 1546.62
         }
       }
     }
   ],
   "latest": {
-    "timestamp_et": "2026-12-17 13:50",
-    "clock": "13:50",
+    "timestamp_et": "2026-12-17 15:55",
+    "clock": "15:55",
     "sectors": {
       "Information Technology": {
         "zh": "科技",
-        "cum_m": 129215.431,
-        "bar_m": 0.0
+        "cum_m": 71202.584,
+        "bar_m": 11831.325
       },
       "Financials": {
         "zh": "金融",
-        "cum_m": 2485.712,
-        "bar_m": 0.0
+        "cum_m": 7937.755,
+        "bar_m": 2864.58
       },
       "Health Care": {
         "zh": "醫療保健",
-        "cum_m": -229.259,
-        "bar_m": 0.0
+        "cum_m": 2426.092,
+        "bar_m": 1579.089
       },
       "Consumer Discretionary": {
         "zh": "非必需消費",
-        "cum_m": 7926.171,
-        "bar_m": 0.0
+        "cum_m": 20592.536,
+        "bar_m": 2272.428
       },
       "Consumer Staples": {
         "zh": "必需消費",
-        "cum_m": -381.636,
-        "bar_m": 0.0
+        "cum_m": 251.296,
+        "bar_m": 563.485
       },
       "Industrials": {
         "zh": "工業",
-        "cum_m": 3484.049,
-        "bar_m": 0.0
+        "cum_m": 7853.06,
+        "bar_m": 2079.68
       },
       "Energy": {
         "zh": "能源",
-        "cum_m": 66.848,
-        "bar_m": 0.0
+        "cum_m": 1433.0,
+        "bar_m": 747.34
       },
       "Utilities": {
         "zh": "公用事業",
-        "cum_m": 825.036,
-        "bar_m": 0.0
+        "cum_m": 1848.927,
+        "bar_m": 706.181
       },
       "Real Estate": {
         "zh": "房地產",
-        "cum_m": 273.273,
-        "bar_m": 0.0
+        "cum_m": 1135.898,
+        "bar_m": 574.325
       },
       "Materials": {
         "zh": "材料",
-        "cum_m": 288.066,
-        "bar_m": 0.0
+        "cum_m": 775.097,
+        "bar_m": 316.299
       },
       "Communication Services": {
         "zh": "通訊服務",
-        "cum_m": 1689.02,
-        "bar_m": 0.0
+        "cum_m": 4911.548,
+        "bar_m": 1546.62
       }
     }
   }
